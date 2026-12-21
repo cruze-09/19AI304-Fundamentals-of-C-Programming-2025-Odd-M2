@@ -56,7 +56,39 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+#define EPSILON 1e-6  // Tolerance for safe floating-point comparison
+
+int main() {
+    float math, science, english, avg;
+
+    printf("Enter marks for Math, Science, and English: ");
+    scanf("%f %f %f", &math, &science, &english);
+
+    avg = (math + science + english) / 3.0f;
+
+    printf("Average Marks: %.2f\n", avg);
+
+    if (avg >= 90.0f - EPSILON) {
+        printf("Grade: A\n");
+    } else {
+        if (avg >= 75.0f - EPSILON) {
+            printf("Grade: B\n");
+        } else {
+            if (avg >= 50.0f - EPSILON) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+
 # Output:
+https://kommodo.ai/i/XhmaqX8Gog25GhgZ6HR2
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +120,20 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include <stdio.h>
+
+int main() {
+    int num = 15;
+
+    for (int i = 1; i <= 10; i++) {
+        printf("%d x %d = %d\n", num, i, num * i);
+    }
+
+    return 0;
+}
+
 # Output:
+https://kommodo.ai/i/SpyJmdneRmFzkg5Zvf7M
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +176,31 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int num, count = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    for (int i = 1; i <= num; i++) {
+        if (num % i == 0) {
+            count++;
+        }
+    }
+
+    if (count == 2) {
+        printf("Prime\n");
+    } else {
+        printf("Not Prime\n");
+    }
+
+    return 0;
+}
+
 # Output:
+https://kommodo.ai/i/Ii3bVcdiRIpQHQ7P4UP0
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +248,33 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int n = 5;
+
+    for (int i = 1; i <= n; i++) {
+        for (int j = 1; j <= n; j++) {
+            if (i == 1) {
+                printf("%d", j);           // Top row: 1 to 5
+            } else if (i == n) {
+                printf("%d", n - j + 1);   // Bottom row: 5 to 1
+            } else if (j == 1) {
+                printf("%d", i);           // Left border: row number
+            } else if (j == n) {
+                printf("%d", n - i + 1);   // Right border: reverse row number
+            } else {
+                printf(" ");               // Hollow space inside
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
 # Output:
+https://kommodo.ai/i/pLOkfYFj3pbV0LkySwm5
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +327,34 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+  Program:
+ #include <stdio.h>
+
+int main() {
+    int n = 7;
+
+    for (int i = 0; i <= n; i++) {
+        // Print increasing numbers on the left (e.g., 7, then 6 7, etc.)
+        for (int j = n - i + 1; j <= n; j++) {
+            printf("%d ", j);
+        }
+
+        // Print the center 0
+        printf("0 ");
+
+        // Print decreasing numbers on the right (e.g., 7, then 7 6, etc.)
+        for (int j = n; j >= n - i + 1; j--) {
+            printf("%d ", j);
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
+Output:
+https://kommodo.ai/i/arViKSggQogzbEljsLrq
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
